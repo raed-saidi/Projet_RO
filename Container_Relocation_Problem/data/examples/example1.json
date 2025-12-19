@@ -1,0 +1,32 @@
+{
+    "name": "Instance Example 1",
+    "description": "Configuration classique avec 4 piles",
+    "stacks": [
+        [4, 2, 6],
+        [3, 8, 1],
+        [7, 5],
+        [9, 10]
+    ],
+    "max_height": 6,
+    "weights": {
+        "1": 25.0,
+        "2": 18.5,
+        "3": 32.0,
+        "4": 15.0,
+        "5": 28.0,
+        "6": 22.0,
+        "7": 35.0,
+        "8": 19.5,
+        "9": 27.0,
+        "10": 21.0
+    },
+    "fragile": {
+        "2": true,
+        "5": true
+    },
+    "hazardous": {
+        "7": true
+    },
+    "crane_cost": 1.0,
+    "fragile_penalty": 2.0
+}

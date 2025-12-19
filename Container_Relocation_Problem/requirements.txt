@@ -1,0 +1,14 @@
+# Dépendances Python pour CRP Solver
+
+# Interface graphique
+PySide6>=6.5.0
+
+# Solveur d'optimisation
+gurobipy>=10.0.0
+
+# Visualisation
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# Utilitaires
+dataclasses-json>=0.5.0
